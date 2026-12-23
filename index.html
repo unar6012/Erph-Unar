@@ -1148,6 +1148,111 @@ PHONE
 
 .demo-category-title{grid-column:1/-1;margin:12px 0 -8px;padding:0 2px;}
 .demo-category-title h3{font-size:22px;color:var(--green);margin:0;}
+
+/* =========================
+   WARNA BERBEZA: DEMO & SUBJEK
+========================= */
+
+/* Demo Menengah: biru-indigo */
+.demo-secondary-title{
+  grid-column:1/-1;
+  margin-top:10px;
+  padding:13px 18px;
+  border-left:5px solid #4f46e5;
+  border-radius:12px;
+  background:linear-gradient(90deg,#eef2ff,#f8faff);
+}
+.demo-secondary-title h3{color:#3730a3}
+.demo-secondary-card{
+  border-color:#c7d2fe;
+  background:linear-gradient(145deg,#ffffff,#f5f7ff);
+}
+.demo-secondary-card .demo-label{color:#4338ca}
+.demo-secondary-card .btn-green{
+  background:linear-gradient(135deg,#4338ca,#6366f1);
+}
+
+/* Demo Rendah: emerald-teal */
+.demo-primary-title{
+  grid-column:1/-1;
+  margin-top:18px;
+  padding:13px 18px;
+  border-left:5px solid #0d9488;
+  border-radius:12px;
+  background:linear-gradient(90deg,#ccfbf1,#f0fdfa);
+}
+.demo-primary-title h3{color:#0f766e}
+.demo-primary-card{
+  border-color:#99f6e4;
+  background:linear-gradient(145deg,#ffffff,#f0fdfa);
+}
+.demo-primary-card .demo-label{color:#0f766e}
+.demo-primary-card .btn-green{
+  background:linear-gradient(135deg,#0f766e,#14b8a6);
+}
+
+/* Subject groups: separate color identity */
+.primary-subject-group{
+  padding:22px;
+  border:1px solid #a7f3d0;
+  border-radius:22px;
+  background:linear-gradient(135deg,rgba(236,253,245,.96),rgba(240,253,250,.92));
+  box-shadow:0 10px 28px rgba(13,148,136,.07);
+}
+.primary-subject-group .subject-group-heading{
+  border-bottom:2px solid #99f6e4;
+}
+.primary-subject-group .subject-group-heading h3{color:#0f766e}
+.primary-subject-group .subject{
+  border-color:#99f6e4;
+  background:linear-gradient(135deg,#ffffff,#ecfdf5);
+  color:#285e57;
+}
+.primary-subject-group .subject:nth-child(4n+1){background:#e0f2fe;border-color:#bae6fd}
+.primary-subject-group .subject:nth-child(4n+2){background:#fef3c7;border-color:#fde68a}
+.primary-subject-group .subject:nth-child(4n+3){background:#fce7f3;border-color:#fbcfe8}
+.primary-subject-group .subject:nth-child(4n){background:#ede9fe;border-color:#ddd6fe}
+.primary-subject-group .subject-range{
+  background:#0f766e;
+  color:#ffffff;
+}
+
+/* Secondary: indigo-violet with its own colored subject chips */
+.secondary-subject-group{
+  margin-top:30px;
+  padding:22px;
+  border:1px solid #c7d2fe;
+  border-radius:22px;
+  background:linear-gradient(135deg,rgba(238,242,255,.97),rgba(250,245,255,.95));
+  box-shadow:0 10px 28px rgba(79,70,229,.07);
+}
+.secondary-subject-group .subject-group-heading{
+  border-bottom:2px solid #c7d2fe;
+}
+.secondary-subject-group .subject-group-heading h3{color:#4338ca}
+.secondary-subject-group .subject{
+  border-color:#c7d2fe;
+  background:linear-gradient(135deg,#ffffff,#eef2ff);
+  color:#3f466e;
+}
+.secondary-subject-group .subject:nth-child(4n+1){background:#e0e7ff;border-color:#c7d2fe}
+.secondary-subject-group .subject:nth-child(4n+2){background:#fae8ff;border-color:#f5d0fe}
+.secondary-subject-group .subject:nth-child(4n+3){background:#ffedd5;border-color:#fed7aa}
+.secondary-subject-group .subject:nth-child(4n){background:#dbeafe;border-color:#bfdbfe}
+.secondary-subject-group .subject-range{
+  background:#4338ca;
+  color:#ffffff;
+}
+.primary-subject-group .subject:hover,
+.secondary-subject-group .subject:hover{
+  transform:translateY(-3px);
+  filter:saturate(1.12);
+  box-shadow:0 8px 18px rgba(30,41,59,.10);
+}
+@media(max-width:700px){
+  .primary-subject-group,.secondary-subject-group{padding:15px;border-radius:17px}
+}
+
 </style>
 </head>
 <body>
@@ -1443,7 +1548,7 @@ DEMO
 <p>Pilih demo mengikut kategori sekolah dan kumpulan. Semua pautan demo Sekolah Rendah kini tersedia.</p>
 </div>
 <div class="demo-grid">
-<div class="demo-category-title"><h3>Demo eRPH Sekolah Menengah</h3></div><div class="demo-card">
+<div class="demo-category-title demo-secondary-title"><h3>🏫 Demo eRPH Sekolah Menengah</h3></div><div class="demo-card demo-secondary-card">
 <div class="demo-label">KUMPULAN A</div>
 <h3>Kedah · Kelantan · Terengganu</h3>
 <p>Demo eRPH untuk Kumpulan A.</p>
@@ -1451,7 +1556,7 @@ DEMO
 Buka Demo →
 </a>
 </div>
-<div class="demo-card">
+<div class="demo-card demo-secondary-card">
 <div class="demo-label">KUMPULAN B</div>
 <h3>12 Negeri / Wilayah</h3>
 <p>
@@ -1463,7 +1568,7 @@ Selangor, Kuala Lumpur, Labuan &amp; Putrajaya.
 Buka Demo →
 </a>
 </div>
-<div class="demo-category-title"><h3>Demo eRPH Sekolah Rendah</h3></div><div class="demo-card">
+<div class="demo-category-title demo-primary-title"><h3>🎒 Demo eRPH Sekolah Rendah</h3></div><div class="demo-card demo-primary-card">
 <div class="demo-label">SEKOLAH RENDAH · KUMPULAN A</div>
 <h3>Demo eRPH Darjah 1–6</h3>
 <p>Contoh eRPH Sekolah Rendah untuk Kumpulan A.</p>
@@ -1574,552 +1679,337 @@ PAKEJ
 ========================= -->
 <section class="section soft" id="pakej">
 <div class="container">
-<div class="heading">
-<div class="eyebrow">PILIHAN PAKEJ</div>
-<h2>Pilih pakej yang sesuai.</h2>
-<p>Pakej berasingan untuk Sekolah Menengah dan Sekolah Rendah. Klik <strong>Lihat Pakej</strong> untuk melihat harga dan pautan bayaran.</p>
-</div>
-<div class="school-package-intro" id="pakej-menengah"><span>🏫</span><div><h3>PAKEJ SEKOLAH MENENGAH</h3><p>Tingkatan 1 hingga Tingkatan 5 · Pilihan pakej sehingga 8 unit</p></div></div>
-<div class="package-box">
-<div class="package-header">1. SEKOLAH MENENGAH — eRPH TANPA JADUAL</div>
-<div class="package-grid">
+  <div class="heading">
+    <div class="eyebrow">PILIHAN PAKEJ</div>
+    <h2>Pilih pakej eRPH UNAR.</h2>
+    <p>Satu pilihan pakej untuk Sekolah Menengah dan Sekolah Rendah. Pilih bilangan tingkatan atau darjah yang diperlukan.</p>
+  </div>
+
+  <span id="pakej-menengah"></span>
+  <span id="pakej-rendah"></span>
+
+  <div class="package-box">
+    <div class="package-header">1. eRPH TANPA JADUAL — SEKOLAH MENENGAH / SEKOLAH RENDAH</div>
+    <div class="package-grid">
+      
 <div class="package-row">
-<div>
-<div class="package-name">1 Tingkatan</div>
-<div class="hidden-price" id="smp1">
-<strong>RM30</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-SATU-TING-1" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+  <div>
+    <div class="package-name">1 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp1">
+      <strong>RM30</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-SATU-TING-1" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp1',this)">Lihat Pakej</button>
+  </div>
 </div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp1',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">2 Tingkatan</div>
-<div class="hidden-price" id="smp2">
-<strong>RM60</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-DUA-TING-2" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp2',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">3 Tingkatan</div>
-<div class="hidden-price" id="smp3">
-<strong>RM90</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TIGA-TING-3" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp3',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">4 Tingkatan</div>
-<div class="hidden-price" id="smp4">
-<strong>RM120</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-EMPAT-TING-4" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp4',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">5 Tingkatan</div>
-<div class="hidden-price" id="smp5">
-<strong>RM150</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LIMA-TING-5" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp5',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">6 Tingkatan</div>
-<div class="hidden-price" id="smp6">
-<strong>RM180</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-ENAM-TING-6" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp6',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">7 Tingkatan</div>
-<div class="hidden-price" id="smp7">
-<strong>RM210</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TUJUH-TING-7" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp7',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">8 Tingkatan</div>
-<div class="hidden-price" id="smp8">
-<strong>RM240</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LAPAN-TING-8" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smp8',this)">Lihat Pakej</button>
-</div>
-</div></div>
 
-</div><div class="package-box">
-<div class="package-header">2. SEKOLAH MENENGAH — eRPH + JADUAL</div>
-<div class="package-grid">
 <div class="package-row">
-<div>
-<div class="package-name">1 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj1">
-<strong>RM60</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-1-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+  <div>
+    <div class="package-name">2 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp2">
+      <strong>RM60</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-DUA-TING-2" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp2',this)">Lihat Pakej</button>
+  </div>
 </div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj1',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">2 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj2">
-<strong>RM90</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-2-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj2',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">3 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj3">
-<strong>RM120</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-3-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj3',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">4 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj4">
-<strong>RM150</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-4-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj4',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">5 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj5">
-<strong>RM180</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-5-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj5',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">6 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj6">
-<strong>RM210</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-6-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj6',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">7 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj7">
-<strong>RM240</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-7-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj7',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">8 Tingkatan + Jadual</div>
-<div class="hidden-price" id="smj8">
-<strong>RM270</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-8-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('smj8',this)">Lihat Pakej</button>
-</div>
-</div></div>
 
-</div><div class="school-package-intro" id="pakej-rendah"><span>🎒</span><div><h3>PAKEJ SEKOLAH RENDAH</h3><p>Darjah 1 hingga Darjah 6 · Pilihan pakej sehingga 8 unit</p></div></div>
-<div class="package-box">
-<div class="package-header">3. SEKOLAH RENDAH — eRPH TANPA JADUAL</div>
-<div class="package-grid">
 <div class="package-row">
-<div>
-<div class="package-name">1 Darjah</div>
-<div class="hidden-price" id="srp1">
-<strong>RM30</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-SATU-TING-1" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+  <div>
+    <div class="package-name">3 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp3">
+      <strong>RM90</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TIGA-TING-3" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp3',this)">Lihat Pakej</button>
+  </div>
 </div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp1',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">2 Darjah</div>
-<div class="hidden-price" id="srp2">
-<strong>RM60</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-DUA-TING-2" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp2',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">3 Darjah</div>
-<div class="hidden-price" id="srp3">
-<strong>RM90</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TIGA-TING-3" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp3',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">4 Darjah</div>
-<div class="hidden-price" id="srp4">
-<strong>RM120</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-EMPAT-TING-4" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp4',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">5 Darjah</div>
-<div class="hidden-price" id="srp5">
-<strong>RM150</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LIMA-TING-5" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp5',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">6 Darjah</div>
-<div class="hidden-price" id="srp6">
-<strong>RM180</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-ENAM-TING-6" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp6',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">7 Darjah</div>
-<div class="hidden-price" id="srp7">
-<strong>RM210</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TUJUH-TING-7" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp7',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">8 Darjah</div>
-<div class="hidden-price" id="srp8">
-<strong>RM240</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LAPAN-TING-8" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srp8',this)">Lihat Pakej</button>
-</div>
-</div></div>
 
-</div><div class="package-box">
-<div class="package-header">4. SEKOLAH RENDAH — eRPH + JADUAL</div>
-<div class="package-grid">
 <div class="package-row">
-<div>
-<div class="package-name">1 Darjah + Jadual</div>
-<div class="hidden-price" id="srj1">
-<strong>RM60</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-1-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj1',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">2 Darjah + Jadual</div>
-<div class="hidden-price" id="srj2">
-<strong>RM90</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-2-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj2',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">3 Darjah + Jadual</div>
-<div class="hidden-price" id="srj3">
-<strong>RM120</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-3-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj3',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">4 Darjah + Jadual</div>
-<div class="hidden-price" id="srj4">
-<strong>RM150</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-4-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj4',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">5 Darjah + Jadual</div>
-<div class="hidden-price" id="srj5">
-<strong>RM180</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-5-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj5',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">6 Darjah + Jadual</div>
-<div class="hidden-price" id="srj6">
-<strong>RM210</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-6-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj6',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">7 Darjah + Jadual</div>
-<div class="hidden-price" id="srj7">
-<strong>RM240</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-7-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj7',this)">Lihat Pakej</button>
-</div>
-</div><div class="package-row">
-<div>
-<div class="package-name">8 Darjah + Jadual</div>
-<div class="hidden-price" id="srj8">
-<strong>RM270</strong>
-<a class="pay-btn" href="https://toyyibpay.com/ERPH-8-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
-<div class="package-form-warning">
-<strong>⚠️ Selepas Bayar</strong>
-Wajib isi Borang Tempahan untuk menerima template eRPH.
-<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
-</div>
-</div>
-</div>
-<div class="package-action">
-<button class="view-btn" onclick="showPrice('srj8',this)">Lihat Pakej</button>
-</div>
-</div></div>
-
-</div><div class="package-box">
-<div class="package-header">5. TAMBAHAN SETTING JADUAL</div>
-<div class="package-grid">
-<div class="package-row"><div><div class="package-name">Setting Jadual Sahaja</div><div class="hidden-price" id="extraSchedule"><strong>RM30</strong><a class="pay-btn" href="https://toyyibpay.com/TAMBAHAN-SETTING-JADUAL-SHJ" rel="noopener" target="_blank">Bayar Sekarang</a><div class="package-form-warning"><strong>⚠️ Selepas Bayar</strong>Wajib isi Borang Tempahan untuk menerima template eRPH.<a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a></div></div></div><div class="package-action"><button class="view-btn" onclick="showPrice('extraSchedule',this)">Lihat Pakej</button></div></div>
+  <div>
+    <div class="package-name">4 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp4">
+      <strong>RM120</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-EMPAT-TING-4" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp4',this)">Lihat Pakej</button>
+  </div>
 </div>
 
+<div class="package-row">
+  <div>
+    <div class="package-name">5 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp5">
+      <strong>RM150</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LIMA-TING-5" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp5',this)">Lihat Pakej</button>
+  </div>
 </div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">6 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp6">
+      <strong>RM180</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-ENAM-TING-6" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp6',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">7 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp7">
+      <strong>RM210</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-TUJUH-TING-7" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp7',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">8 Tingkatan / Darjah</div>
+    <div class="hidden-price" id="sharedp8">
+      <strong>RM240</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-UNAR-LAPAN-TING-8" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedp8',this)">Lihat Pakej</button>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <div class="package-box">
+    <div class="package-header">2. eRPH + JADUAL — SEKOLAH MENENGAH / SEKOLAH RENDAH</div>
+    <div class="package-grid">
+      
+<div class="package-row">
+  <div>
+    <div class="package-name">1 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj1">
+      <strong>RM60</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-1-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj1',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">2 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj2">
+      <strong>RM90</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-2-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj2',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">3 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj3">
+      <strong>RM120</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-3-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj3',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">4 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj4">
+      <strong>RM150</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-4-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj4',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">5 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj5">
+      <strong>RM180</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-5-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj5',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">6 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj6">
+      <strong>RM210</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-6-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj6',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">7 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj7">
+      <strong>RM240</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-7-TING-JDUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj7',this)">Lihat Pakej</button>
+  </div>
+</div>
+
+<div class="package-row">
+  <div>
+    <div class="package-name">8 Tingkatan / Darjah + Jadual</div>
+    <div class="hidden-price" id="sharedj8">
+      <strong>RM270</strong>
+      <a class="pay-btn" href="https://toyyibpay.com/ERPH-8-TING-JADUAL" rel="noopener" target="_blank">Bayar Sekarang</a>
+      <div class="package-form-warning">
+        <strong>⚠️ Selepas Bayar</strong>
+        Wajib isi Borang Tempahan untuk menerima template eRPH.
+        <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+      </div>
+    </div>
+  </div>
+  <div class="package-action">
+    <button class="view-btn" onclick="showPrice('sharedj8',this)">Lihat Pakej</button>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <div class="package-box">
+    <div class="package-header">3. TAMBAHAN SETTING JADUAL</div>
+    <div class="package-grid">
+      <div class="package-row">
+        <div>
+          <div class="package-name">Setting Jadual Sahaja</div>
+          <div class="hidden-price" id="extraSchedule">
+            <strong>RM30</strong>
+            <a class="pay-btn" href="https://toyyibpay.com/TAMBAHAN-SETTING-JADUAL-SHJ" rel="noopener" target="_blank">Bayar Sekarang</a>
+            <div class="package-form-warning">
+              <strong>⚠️ Selepas Bayar</strong>
+              Wajib isi Borang Tempahan untuk menerima template eRPH.
+              <a class="form-btn-small" href="https://forms.gle/Bzkx7dDErswXUU1K6" rel="noopener" target="_blank">📝 Isi Borang Tempahan</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-action">
+          <button class="view-btn" onclick="showPrice('extraSchedule',this)">Lihat Pakej</button>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 </section>
 <!-- =========================
@@ -2132,7 +2022,7 @@ SUBJEK
 <h2>Mata pelajaran eRPH UNAR 2027.</h2>
 <p>Senarai mata pelajaran diasingkan mengikut kategori sekolah dan tahap pengajian.</p>
 </div>
-<div class="subject-group">
+<div class="subject-group primary-subject-group">
 <div class="subject-group-heading">
 <h3>🎒 Sekolah Rendah — KSSR</h3>
 <p>Mata pelajaran untuk Darjah 1 hingga Darjah 6 mengikut tahap yang ditawarkan.</p>
@@ -2152,7 +2042,7 @@ SUBJEK
 <span class="subject">🛠️ Reka Bentuk dan Teknologi (RBT) <small class="subject-range">D4–D6</small></span>
 </div>
 </div>
-<div class="subject-group">
+<div class="subject-group secondary-subject-group">
 <div class="subject-group-heading">
 <h3>🏫 Sekolah Menengah — KSSM</h3>
 <p>Antara mata pelajaran yang tersedia untuk Tingkatan 1 hingga Tingkatan 5.</p>
