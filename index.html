@@ -1253,6 +1253,66 @@ PHONE
   .primary-subject-group,.secondary-subject-group{padding:15px;border-radius:17px}
 }
 
+
+/* Seragamkan susun atur kad demo Menengah dan Rendah */
+.demo-grid{
+  align-items:stretch;
+}
+.demo-card.demo-secondary-card,
+.demo-card.demo-primary-card{
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:30px;
+  border-radius:22px;
+  box-shadow:0 8px 25px rgba(5,40,35,.07);
+}
+.demo-card.demo-secondary-card h3,
+.demo-card.demo-primary-card h3{
+  font-size:23px;
+  line-height:1.3;
+  margin:10px 0;
+  min-height:30px;
+}
+.demo-card.demo-secondary-card p,
+.demo-card.demo-primary-card p{
+  font-size:14px;
+  line-height:1.6;
+  margin:0 0 20px;
+  min-height:44px;
+}
+.demo-card.demo-secondary-card .btn,
+.demo-card.demo-primary-card .btn{
+  margin-top:auto;
+  min-width:135px;
+  text-align:center;
+  padding:13px 20px;
+  border-radius:13px;
+  font-weight:700;
+}
+.demo-secondary-title,
+.demo-primary-title{
+  min-height:52px;
+  display:flex;
+  align-items:center;
+  padding:12px 18px;
+  margin:18px 0 0;
+}
+.demo-secondary-title h3,
+.demo-primary-title h3{
+  font-size:21px;
+  line-height:1.3;
+}
+@media(max-width:700px){
+  .demo-card.demo-secondary-card,
+  .demo-card.demo-primary-card{min-height:unset;padding:22px}
+  .demo-card.demo-secondary-card h3,
+  .demo-card.demo-primary-card h3{font-size:20px;min-height:unset}
+  .demo-card.demo-secondary-card p,
+  .demo-card.demo-primary-card p{min-height:unset}
+}
+
 </style>
 </head>
 <body>
@@ -1335,17 +1395,26 @@ memudahkan pengurusan RPH guru.
 <!-- =========================
 BILANGAN PELAWAT
 ========================= -->
-<section class="visitor-counter">
+<section class="visitor-counter" id="jumlah-pelawat">
 <div class="visitor-counter-inner">
-<span class="visitor-icon">👁️</span>
-<span class="visitor-label">
-Jumlah Pelawat:
-</span>
-<div action="view" bg="transparent" class="counterapi" color="#047857" key="website" label="pelawat" noicon="true" nolink="true" ns="erphunar" startNumber="202" style="min-height:30px;">
-</div>
+  <span class="visitor-icon" aria-hidden="true">👁️</span>
+  <span class="visitor-label">Jumlah Pelawat:</span>
+  <div
+    action="view"
+    class="counterapi"
+    color="#047857"
+    key="website"
+    label="pelawat"
+    noicon="true"
+    nolink="true"
+    ns="erphunar"
+    startnumber="202"
+    style="min-height:30px;display:inline-flex;align-items:center;"
+    aria-label="Jumlah pelawat eRPH UNAR"
+  >202</div>
 </div>
 </section>
-<script async="" src="https://counterapi.com/c.js"></script>
+<script async src="https://counterapi.com/c.js"></script>
 <!-- =========================
 TRUST
 ========================= -->
@@ -1569,17 +1638,17 @@ Buka Demo →
 </a>
 </div>
 <div class="demo-category-title demo-primary-title"><h3>🎒 Demo eRPH Sekolah Rendah</h3></div><div class="demo-card demo-primary-card">
-<div class="demo-label">SEKOLAH RENDAH · KUMPULAN A</div>
-<h3>Demo eRPH untuk Kumpulan A</h3>
-<p>Contoh eRPH Sekolah Rendah untuk Kumpulan A.</p>
+<div class="demo-label">KUMPULAN A · SEKOLAH RENDAH</div>
+<h3>Darjah 1–6</h3>
+<p>Contoh eRPH Sekolah Rendah bagi Kumpulan A.</p>
 <a class="btn btn-green" href="https://docs.google.com/spreadsheets/d/1eCrBILABGa8wrxD8y3D2yKGOqkhLFGTZ_YfAkXbFEus/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
 Buka Demo →
 </a>
 </div>
-<div class="demo-card">
-<div class="demo-label">SEKOLAH RENDAH · KUMPULAN B</div>
-<h3>Demo eRPH untuk Kumpulan B</h3>
-<p>Contoh eRPH Sekolah Rendah untuk Kumpulan B.</p>
+<div class="demo-card demo-primary-card">
+<div class="demo-label">KUMPULAN B · SEKOLAH RENDAH</div>
+<h3>Darjah 1–6</h3>
+<p>Contoh eRPH Sekolah Rendah bagi Kumpulan B.</p>
 <a class="btn btn-green" href="https://docs.google.com/spreadsheets/d/1-BlZH4W5Mhu3KttBYsVq-4UxpWP-9bimeO-Be2NOt7Y/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
 Buka Demo →
 </a>
