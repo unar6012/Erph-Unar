@@ -1399,22 +1399,32 @@ BILANGAN PELAWAT
 <div class="visitor-counter-inner">
   <span class="visitor-icon" aria-hidden="true">👁️</span>
   <span class="visitor-label">Jumlah Pelawat:</span>
-  <div
-    action="view"
-    class="counterapi"
-    color="#047857"
-    key="website"
-    label="pelawat"
-    noicon="true"
-    nolink="true"
-    ns="erphunar"
-    startnumber="202"
-    style="min-height:30px;display:inline-flex;align-items:center;"
-    aria-label="Jumlah pelawat eRPH UNAR"
-  >202</div>
+  <strong id="visitorCount" style="min-width:42px;color:#047857;font-size:18px;font-weight:800;" aria-live="polite">100</strong>
 </div>
 </section>
-<script async src="https://counterapi.com/c.js"></script>
+<script>
+/* Kaunter pelawat eRPH UNAR melalui Google Apps Script + CounterAPI */
+(function () {
+  const webAppUrl = "https://script.google.com/macros/s/AKfycbzjbVOCnagm5_l3JToKKieUPJgkregpegoTu9ANVc35SldTO-wtsf7PSY4Nuev1HJvTcA/exec";
+  const display = document.getElementById("visitorCount");
+
+  // Callback JSONP: elakkan isu CORS ketika memanggil Google Apps Script.
+  window.updateUnarVisitorCount = function (data) {
+    if (data && data.status === 200 && Number.isFinite(Number(data.count))) {
+      display.textContent = Number(data.count).toLocaleString("en-MY");
+    }
+  };
+
+  const script = document.createElement("script");
+  script.src = webAppUrl + "?callback=updateUnarVisitorCount&ts=" + Date.now();
+  script.async = true;
+  script.onerror = function () {
+    // Jika sambungan gagal, kekalkan angka asas sebagai paparan sementara.
+    display.textContent = "100";
+  };
+  document.body.appendChild(script);
+})();
+</script>
 <!-- =========================
 TRUST
 ========================= -->
